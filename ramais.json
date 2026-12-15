@@ -28,7 +28,7 @@
       "responsavel": "Aline",
       "ramal": "263",
       "departamento": "Depósito",
-      "piso": "Terréo"
+      "piso": "Térreo"
     },
     {
       "responsavel": "Aluguel Social - Recepção",
@@ -207,13 +207,13 @@
     {
       "responsavel": "Eduardo Campos",
       "ramal": "173",
-      "departamento": "SUAS - Prestação de contas",
+      "departamento": "SUAS - Prestação de Contas",
       "piso": "2º"
     },
     {
       "responsavel": "Eduardo Vaz",
       "ramal": "193",
-      "departamento": "Suas - CadÚnico - Vigilância - Cad.Brasil",
+      "departamento": "SUAS - CadÚnico - Vigilância - Cad.Brasil",
       "piso": "2º"
     },
     {
@@ -225,13 +225,13 @@
     {
       "responsavel": "Eliane/Virgínia",
       "ramal": "156",
-      "departamento": "Atendimento Serviçõ Social",
+      "departamento": "Atendimento Serviço Social",
       "piso": "Térreo"
     },
     {
       "responsavel": "Elisangela",
       "ramal": "167",
-      "departamento": "Admnistração-Apoio Administrativo",
+      "departamento": "Administração-Apoio Administrativo",
       "piso": "2º"
     },
     {
@@ -303,7 +303,7 @@
     {
       "responsavel": "Grazi",
       "ramal": "172",
-      "departamento": "Suas - Administrativo",
+      "departamento": "SUAS - Administrativo",
       "piso": "2º"
     },
     {
@@ -321,7 +321,7 @@
     {
       "responsavel": "Janaina",
       "ramal": "214",
-      "departamento": "Suas - CadÚnico - Vigiância - Cad.Brasil",
+      "departamento": "SUAS - CadÚnico - Vigiância - Cad.Brasil",
       "piso": "2º"
     },
     {
@@ -337,7 +337,7 @@
       "piso": "2º"
     },
     {
-      "responsavel": "kelly",
+      "responsavel": "Kelly",
       "ramal": "132",
       "departamento": "Proteção Especial - Coordenação",
       "piso": "2º"
@@ -501,7 +501,7 @@
     {
       "responsavel": "Ricardo Santos",
       "ramal": "228",
-      "departamento": "Acessoria",
+      "departamento": "Assessoria",
       "piso": "2º"
     },
     {
@@ -555,7 +555,7 @@
     {
       "responsavel": "Shirlei",
       "ramal": "231",
-      "departamento": "SUAS - Prestação decontas",
+      "departamento": "SUAS - Prestação de Contas",
       "piso": "2º"
     },
     {
@@ -825,7 +825,7 @@
       "piso": "2º"
     },
     {
-      "responsavel": "Lenadro Henrique",
+      "responsavel": "Leandro Henrique",
       "ramal": "242",
       "departamento": "Morar Bem",
       "piso": "2º"
