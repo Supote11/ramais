@@ -81,7 +81,7 @@
     {
       "responsavel": "Artur/Dani",
       "ramal": "159",
-      "departamento": "Deposito",
+      "departamento": "Depósito",
       "piso": "Térreo"
     },
     {
@@ -139,9 +139,9 @@
       "piso": "2º"
     },
     {
-      "responsavel": "cozinha-Refeitório",
+      "responsavel": "Cozinha-Refeitório",
       "ramal": "125",
-      "departamento": "Cozinha refeitório",
+      "departamento": "Cozinha Refeitório",
       "piso": "2º"
     },
     {
@@ -219,11 +219,11 @@
     {
       "responsavel": "Eliane",
       "ramal": "141",
-      "departamento": "SUAS - Prestação de contas",
+      "departamento": "SUAS - Prestação de Contas",
       "piso": "2º"
     },
     {
-      "responsavel": "Eliane/Virgínia",
+      "responsavel": "Eliane",
       "ramal": "156",
       "departamento": "Atendimento Serviço Social",
       "piso": "Térreo"
@@ -285,7 +285,7 @@
     {
       "responsavel": "Gilson",
       "ramal": "117",
-      "departamento": "Suas-Recepção",
+      "departamento": "SUAS-Recepção",
       "piso": "2º"
     },
     {
@@ -399,7 +399,7 @@
     {
       "responsavel": "Maria Vicentina",
       "ramal": "106",
-      "departamento": "SUAS - Prestação de contas",
+      "departamento": "SUAS - Prestação de Contas",
       "piso": "2º"
     },
     {
@@ -429,7 +429,7 @@
     {
       "responsavel": "Michele",
       "ramal": "260",
-      "departamento": "Proteção especial",
+      "departamento": "Proteção Especial",
       "piso": "2º"
     },
     {
@@ -465,7 +465,7 @@
     {
       "responsavel": "Priscila",
       "ramal": "244",
-      "departamento": "Projetos-Fundo social",
+      "departamento": "Projetos-Fundo Social",
       "piso": "2º"
     },
     {
