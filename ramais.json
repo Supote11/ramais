@@ -20,12 +20,6 @@
     },
     {
       "responsavel": "Aline",
-      "ramal": "220",
-      "departamento": "Projetos",
-      "piso": "1º"
-    },
-    {
-      "responsavel": "Aline",
       "ramal": "263",
       "departamento": "Depósito",
       "piso": "Térreo"
@@ -439,6 +433,12 @@
       "piso": "Térreo"
     },
     {
+      "responsavel": "Nanci",
+      "ramal": "220",
+      "departamento": "Projetos",
+      "piso": "1º"
+    },
+    {
       "responsavel": "Osvana",
       "ramal": "235",
       "departamento": "Atendimento - Coordenação",
@@ -463,10 +463,10 @@
       "piso": "2º"
     },
     {
-      "responsavel": "Priscila",
-      "ramal": "244",
-      "departamento": "Projetos-Fundo Social",
-      "piso": "2º"
+      "responsavel": "Projetos",
+      "ramal": "162",
+      "departamento": "Projetos",
+      "piso": "1º"
     },
     {
       "responsavel": "Recep.Projetos/Cursos",
@@ -566,9 +566,9 @@
     },
     {
       "responsavel": "Tereza",
-      "ramal": "162",
-      "departamento": "Projetos",
-      "piso": "1º"
+      "ramal": "244",
+      "departamento": "Projetos-Fundo Social",
+      "piso": "2º"
     },
     {
       "responsavel": "Thais",
